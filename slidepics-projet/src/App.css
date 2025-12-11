@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:  #e8d5b7 ;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color:   #E8B7B7;
+    width: 100%;
+    box-shadow: 3px 4px 4px #ccaeae;
+    position: fixed;
+    height: 80px;
+    margin-top: 1px;
+}
+.links ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin-right: 140px;
+    position:relative ;
+    top: 25px;
+    
+    
+}
+.title h2{
+    font-size: 25px;
+    margin-top: 20px;
+}
+li{
+    font-size: 20px;
+    color:#E8B7B7 ;
+    
+}
+.carousel-container {
+  width: 90%;
+  overflow: hidden;
+  position: relative;
+  margin-left: 65px;
+  border-radius: 10px;
+  
+}
+
+.carousel-inner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+   
+}
+
+.carousel-slide {
+  min-width: 100%; 
+  box-sizing: border-box;
+  padding: 20px;
+  text-align: center;
+}
+.carousel-slide p{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.carousel-slide h1{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+@media (width < 500px){
+  
+}
